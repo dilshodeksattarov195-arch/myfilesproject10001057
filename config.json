@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configsarse",
+        "uuid": 3757635,
+        "checksum": "rkauxa"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
